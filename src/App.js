@@ -278,7 +278,7 @@ function ThemeToggle() {
           onClick={() => setDark(d => !d)}
           className="p-2 rounded-xl border border-slate-300 bg-white/60 dark:border-slate-700 dark:bg-slate-800/60 hover:bg-white dark:hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-orange-500/50 backdrop-blur-sm transition-all cursor-pointer shadow-sm text-lg"
           aria-pressed={dark}
-          aria-label="Change the white/dark theme of the website"
+          aria-label="Change the light/dark theme of the website"
       >
         {dark ? "🌙" : "☀️"}
       </button>
