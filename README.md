@@ -50,7 +50,19 @@ Runs the app in development mode.
 npm run build
 ```
 
-Builds the app for production.
+Builds the app for production. A `postbuild` step writes one page per language (`/de/`, `/en/`, `/nl/`, `/fr/`) with translated link-preview tags, so a shared link shows its own title and image in Discord, WhatsApp and similar apps.
+
+### Link preview images
+
+```bash
+npm run og-images
+```
+
+Renders `public/og/og-<lang>.png` (1200×630) from each tagline with a local Chrome (set `CHROME=/path/to/chrome` if needed). Run it after changing a tagline or adding a language and commit the images.
+
+### Adding a language
+
+Copy a block in `src/translation.json`, translate every key (including `ogLocale` and `ogImageAlt`), then run `npm run og-images`.
 
 ---
 

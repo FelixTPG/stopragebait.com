@@ -1,11 +1,16 @@
 {
   "de": {
-    "flag": "🇩🇪",
+    "name": "Deutsch",
     "title": "Stop Ragebait",
+    "ogLocale": "de_DE",
+    "ogImageAlt": "Explosions-Emoji neben dem Text",
     "tagline": "Dieser Beitrag ist ein Köder. Stoppe den Ragebait.",
     "sub": "Du hast diesen Link erhalten, weil dein Beitrag (oder deine Reaktion darauf) künstliche Wut schürt, statt echten Mehrwert zu bieten.",
     "cta": "Link kopieren",
     "copied": "Kopiert!",
+    "langLabel": "Sprache",
+    "themeToDark": "Dunkles Farbschema einschalten",
+    "themeToLight": "Helles Farbschema einschalten",
     "whyTitle": "Warum das wichtig ist",
     "why": [
       "Ragebait manipuliert Emotionen, um Klicks und Kommentare zu erzwingen.",
@@ -57,12 +62,17 @@
     "share": "Magst du diese Erinnerung? Teile den Link oder nutze den Hashtag #StopRagebait."
   },
   "en": {
-    "flag": "🇬🇧",
+    "name": "English",
     "title": "Stop Ragebait",
+    "ogLocale": "en_GB",
+    "ogImageAlt": "Explosion emoji next to the text",
     "tagline": "This post is a trap. Stop the ragebait.",
     "sub": "You received this link because your post (or your reaction to it) is fueling artificial rage instead of providing value.",
     "cta": "Copy link",
     "copied": "Copied!",
+    "langLabel": "Language",
+    "themeToDark": "Switch to dark colour scheme",
+    "themeToLight": "Switch to light colour scheme",
     "whyTitle": "Why it matters",
     "why": [
       "Ragebait manipulates emotions to force clicks and comments.",
@@ -114,12 +124,17 @@
     "share": "Like this reminder? Share the link or use the hashtag #StopRagebait."
   },
   "nl": {
-    "flag": "🇳🇱",
+    "name": "Nederlands",
     "title": "Stop Ragebait",
+    "ogLocale": "nl_NL",
+    "ogImageAlt": "Explosie-emoji naast de tekst",
     "tagline": "Deze post is een val. Stop de ragebait.",
     "sub": "Je hebt deze link ontvangen omdat jouw post (of je reactie erop) kunstmatige woede aanwakkert in plaats van echte waarde te bieden.",
     "cta": "Link kopiëren",
     "copied": "Gekopieerd!",
+    "langLabel": "Taal",
+    "themeToDark": "Donker kleurenschema inschakelen",
+    "themeToLight": "Licht kleurenschema inschakelen",
     "whyTitle": "Waarom dit belangrijk is",
     "why": [
       "Ragebait manipuleert emoties om kliks en reacties af te dwingen.",
@@ -171,12 +186,17 @@
     "share": "Vind je dit een goede reminder? Deel de link of gebruik de hashtag #StopRagebait."
   },
   "fr": {
-    "flag": "🇫🇷",
+    "name": "Français",
     "title": "Stop Ragebait",
+    "ogLocale": "fr_FR",
+    "ogImageAlt": "Emoji explosion à côté du texte",
     "tagline": "Ce post est un piège. Arrêtez le ragebait.",
     "sub": "Vous avez reçu ce lien parce que votre post (ou votre réaction) attise une colère artificielle au lieu d'apporter de la valeur.",
     "cta": "Copier le lien",
     "copied": "Copié !",
+    "langLabel": "Langue",
+    "themeToDark": "Activer le thème sombre",
+    "themeToLight": "Activer le thème clair",
     "whyTitle": "Pourquoi c'est important",
     "why": [
       "Le ragebait manipule les émotions pour forcer les clics et les commentaires.",

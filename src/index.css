@@ -2,8 +2,51 @@
 @tailwind components;
 @tailwind utilities;
 
+/*
+  Palette inspired by nohello.net: near-white paper, navy ink,
+  one red accent (the "stop"). Dark mode keeps the navy family.
+*/
+:root {
+  --bg: #f8f9fb;
+  --surface: #ffffff;
+  --ink: #04143a;
+  --ink-soft: #2b3550;
+  --muted: #5d6578;
+  --line: #e3e6ec;
+  --accent: #d32f2f;
+  --accent-hover: #b71f1f;
+  --on-accent: #ffffff;
+  --bad-bg: #fdf2f1;
+  --bad-line: #f3d0cc;
+  --bad-ink: #a3231b;
+  --good-bg: #eff8f3;
+  --good-line: #c9e6d6;
+  --good-ink: #1d6b45;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #0b1120;
+  --surface: #131b2e;
+  --ink: #e7eaf1;
+  --ink-soft: #c5ccda;
+  --muted: #9aa3b5;
+  --line: #243049;
+  --accent: #ff6b5e;
+  --accent-hover: #ff8a7f;
+  --on-accent: #0b1120;
+  --bad-bg: #24141b;
+  --bad-line: #4a2228;
+  --bad-ink: #ff9d93;
+  --good-bg: #0f2420;
+  --good-line: #1d4537;
+  --good-ink: #7fd3a7;
+  color-scheme: dark;
+}
+
 body {
   margin: 0;
+  background: var(--bg);
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
     sans-serif;
@@ -14,4 +57,10 @@ body {
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+  }
 }
