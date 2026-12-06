@@ -5,41 +5,103 @@
     "ogLocale": "de_DE",
     "ogImageAlt": "Explosions-Emoji neben dem Text",
     "tagline": "Dieser Beitrag ist ein Köder. Stoppe den Ragebait.",
+    "lead": "Stell dir vor, jemand stellt sich in die Fußgängerzone und brüllt absichtlich Unsinn, nur damit sich möglichst viele Leute um ihn sammeln und zurückbrüllen. 📢",
     "sub": "Du hast diesen Link erhalten, weil dein Beitrag (oder deine Reaktion darauf) künstliche Wut schürt, statt echten Mehrwert zu bieten.",
     "cta": "Link kopieren",
     "copied": "Kopiert!",
     "langLabel": "Sprache",
     "themeToDark": "Dunkles Farbschema einschalten",
     "themeToLight": "Helles Farbschema einschalten",
-    "whyTitle": "Warum das wichtig ist",
-    "why": [
-      "Ragebait manipuliert Emotionen, um Klicks und Kommentare zu erzwingen.",
-      "Es vergiftet die Diskussionskultur für billige Reichweite.",
-      "Es macht uns alle dümmer, weil wir über Schatten boxen statt über Fakten."
+    "statsLabels": [
+      "Antworten",
+      "Reposts",
+      "Likes"
     ],
-    "dosTitle": "An den Ersteller: Mach es besser",
-    "dos": [
-      "Kritisiere die Sache, nicht die Person.",
-      "Lass die Hyperbeln weg ('Unfassbar!', 'Skandal!').",
-      "Verlinke echte Quellen, statt Screenshots zu verfälschen.",
-      "Akzeptiere, dass andere Meinungen existieren, ohne auszurasten."
+    "badTitle": "❌ So nicht",
+    "badPostLabel": "Beispiel: ein Ragebait-Post mit Antworten",
+    "badPost": {
+      "author": "Kevin",
+      "handle": "@kevin_meint",
+      "time": "vor 2 Std.",
+      "text": "UNFASSBAR!!! 😡 Die Stadt baut jetzt RADWEGE und streicht dafür Parkplätze. Wer das gut findet, hat vom echten Leben keine Ahnung. Teilen, bevor es gelöscht wird!!!",
+      "stats": [
+        "1.284",
+        "3.402",
+        "812"
+      ],
+      "replies": [
+        {
+          "author": "Sabine",
+          "handle": "@sabine_m",
+          "text": "Was für ein Schwachsinn, informier dich mal!!! 🤬"
+        },
+        {
+          "author": "Tom",
+          "handle": "@tom.b",
+          "text": "Genau wegen Leuten wie dir geht alles den Bach runter."
+        },
+        {
+          "author": "Lea",
+          "handle": "@lea",
+          "text": "stopragebait.com/de",
+          "link": true
+        }
+      ]
+    },
+    "badText": [
+      "Kevin geht es nicht um Radwege. Es geht ihm um Reaktionen: Großbuchstaben, Empörung, ein Feindbild und künstlicher Zeitdruck. Jede wütende Antwort spült den Post im Feed weiter nach oben.",
+      "Sabine und Tom haben genau das getan, was der Post wollte. Kevin hat jetzt mehr Reichweite, und niemand weiß mehr über Radwege als vorher. Lea hat es richtig gemacht: *Link drunter, weiterscrollen.*"
     ],
-    "dontsTitle": "An die Community: Fall nicht drauf rein",
+    "badListTitle": "Wenn du so einen Post siehst:",
     "donts": [
       "Schreib keinen wütenden Kommentar – das gibt dem Ersteller Geld.",
       "Teile den Post nicht, um zu zeigen, wie 'doof' er ist.",
       "Lass dich nicht auf Gaslighting oder Ad-Hominem-Attacken ein.",
       "Verschwende keine Lebenszeit an jemanden, der nur provozieren will."
     ],
-    "examplesTitle": "Die Intention erkennen",
-    "bad": "Ragebait-Taktik",
-    "good": "Ehrlicher Diskurs",
-    "ex1bad": "Absichtliche Fehler einbauen, damit Leute sie korrigieren.",
-    "ex1good": "Sorgfalt walten lassen und Korrekturen dankend annehmen.",
-    "ex2bad": "Komplexe Themen auf 'Wir gegen Die' reduzieren.",
-    "ex2good": "Nuancen zulassen und unterschiedliche Perspektiven beleuchten.",
-    "ex3bad": "Wut-Emojis und Caps Lock als Ersatz für Argumente.",
-    "ex3good": "Ruhig bleiben. Wer schreit, hat meistens Unrecht.",
+    "badOutro": "*Nicht wütend antworten. Nicht teilen. Weiterscrollen.* 😮‍💨",
+    "goodTitle": "✅ Stattdessen so",
+    "goodPostLabel": "Beispiel: ein sachlicher Post mit Antworten",
+    "goodPost": {
+      "author": "Kevin",
+      "handle": "@kevin_meint",
+      "time": "vor 2 Std.",
+      "text": "Die Stadt plant neue Radwege in der Innenstadt, dafür fallen rund 200 Parkplätze weg. Ich bin skeptisch, weil ich beruflich aufs Auto angewiesen bin. Wie seht ihr das?",
+      "stats": [
+        "24",
+        "3",
+        "57"
+      ],
+      "replies": [
+        {
+          "author": "Sabine",
+          "handle": "@sabine_m",
+          "text": "Verstehe ich. Laut Plan kommen aber neue Lieferzonen dazu, vielleicht hilft dir das?"
+        },
+        {
+          "author": "Tom",
+          "handle": "@tom.b",
+          "text": "Ich fahre jeden Tag Rad und freue mich drauf. Dass Parkplätze fehlen werden, stimmt aber."
+        },
+        {
+          "author": "Kevin",
+          "handle": "@kevin_meint",
+          "text": "Die Lieferzonen hatte ich übersehen, danke! 👍"
+        }
+      ]
+    },
+    "goodText": [
+      "Gleiches Thema, gleicher Kevin. Aber diesmal mit Fakten, einer ehrlichen eigenen Meinung und einer echten Frage.",
+      "Die Antworten sind ruhiger, weil niemand angegriffen wird. Vielleicht ändert keiner seine Meinung, aber *alle wissen danach mehr.*"
+    ],
+    "goodListTitle": "Was einen guten Post ausmacht:",
+    "dos": [
+      "Kritisiere die Sache, nicht die Person.",
+      "Lass die Hyperbeln weg ('Unfassbar!', 'Skandal!').",
+      "Verlinke echte Quellen, statt Screenshots zu verfälschen.",
+      "Akzeptiere, dass andere Meinungen existieren, ohne auszurasten."
+    ],
+    "goodOutro": "*Wer überzeugen will, braucht keinen Köder.* 🤝",
     "quickTitle": "Schnell-Check (bevor du postest)",
     "quick": [
       "Hast du Fakten oder nur Puls?",
@@ -57,9 +119,10 @@
         "*Gras anfassen:* Die Welt ist außerhalb deines Feeds meistens viel friedlicher."
       ]
     },
+    "share": "Magst du diese Erinnerung? Teile den Link oder nutze den Hashtag #StopRagebait.",
+    "footerNote": "Das Ganze ist nur halb ernst gemeint. Sei also bitte nicht sauer auf die Person, die dir diesen Link geschickt hat. 😉",
     "footerLeft": "Dieses Projekt ist frei nutzbar. (CC BY 3.0)",
-    "footerRight": "Gemacht mit ♥️ und einem Hauch Sarkasmus.",
-    "share": "Magst du diese Erinnerung? Teile den Link oder nutze den Hashtag #StopRagebait."
+    "footerRight": "Gemacht mit ♥️ und einem Hauch Sarkasmus."
   },
   "en": {
     "name": "English",
@@ -67,41 +130,103 @@
     "ogLocale": "en_GB",
     "ogImageAlt": "Explosion emoji next to the text",
     "tagline": "This post is a trap. Stop the ragebait.",
+    "lead": "Imagine someone standing in the middle of a busy street, deliberately shouting nonsense, just so as many people as possible gather around and shout back. 📢",
     "sub": "You received this link because your post (or your reaction to it) is fueling artificial rage instead of providing value.",
     "cta": "Copy link",
     "copied": "Copied!",
     "langLabel": "Language",
     "themeToDark": "Switch to dark colour scheme",
     "themeToLight": "Switch to light colour scheme",
-    "whyTitle": "Why it matters",
-    "why": [
-      "Ragebait manipulates emotions to force clicks and comments.",
-      "It poisons online culture for cheap reach.",
-      "It makes us all look foolish by fighting shadows instead of facts."
+    "statsLabels": [
+      "Replies",
+      "Reposts",
+      "Likes"
     ],
-    "dosTitle": "To the Creator: Do better",
-    "dos": [
-      "Criticize the issue, not the person.",
-      "Drop the hyperboles ('Unbelievable!', 'Scandal!').",
-      "Link real sources instead of doctoring screenshots.",
-      "Accept that other opinions exist without losing your cool."
+    "badTitle": "❌ Don't do this",
+    "badPostLabel": "Example: a ragebait post with replies",
+    "badPost": {
+      "author": "Kevin",
+      "handle": "@kevin_thinks",
+      "time": "2h",
+      "text": "UNBELIEVABLE!!! 😡 The city is building BIKE LANES and scrapping parking for it. Anyone who supports this has no clue about real life. Share before it gets deleted!!!",
+      "stats": [
+        "1,284",
+        "3,402",
+        "812"
+      ],
+      "replies": [
+        {
+          "author": "Sabine",
+          "handle": "@sabine_m",
+          "text": "What utter nonsense, educate yourself!!! 🤬"
+        },
+        {
+          "author": "Tom",
+          "handle": "@tom.b",
+          "text": "People like you are exactly why everything is going downhill."
+        },
+        {
+          "author": "Lea",
+          "handle": "@lea",
+          "text": "stopragebait.com/en",
+          "link": true
+        }
+      ]
+    },
+    "badText": [
+      "Kevin doesn't care about bike lanes. He cares about reactions: caps lock, outrage, an enemy and fake urgency. Every angry reply pushes the post further up the feed.",
+      "Sabine and Tom did exactly what the post wanted. Kevin now has more reach, and nobody knows more about bike lanes than before. Lea got it right: *drop the link, keep scrolling.*"
     ],
-    "dontsTitle": "To the Community: Don't fall for it",
+    "badListTitle": "When you see a post like this:",
     "donts": [
       "Don't write an angry comment – that pays the creator.",
       "Don't share the post just to show how 'dumb' it is.",
       "Don't engage in gaslighting or ad-hominem attacks.",
       "Don't waste your life on someone who only wants to provoke."
     ],
-    "examplesTitle": "Spotting the Intent",
-    "bad": "Ragebait Tactic",
-    "good": "Honest Discourse",
-    "ex1bad": "Making deliberate mistakes so people feel forced to correct them.",
-    "ex1good": "Being diligent and accepting corrections gracefully.",
-    "ex2bad": "Reducing complex issues to 'Us vs. Them'.",
-    "ex2good": "Allowing nuance and looking at different perspectives.",
-    "ex3bad": "Using rage emojis and caps lock as a substitute for arguments.",
-    "ex3good": "Stay calm. Whoever screams the loudest usually has the weakest point.",
+    "badOutro": "*Don't reply angrily. Don't share. Keep scrolling.* 😮‍💨",
+    "goodTitle": "✅ Instead try this",
+    "goodPostLabel": "Example: a fair post with replies",
+    "goodPost": {
+      "author": "Kevin",
+      "handle": "@kevin_thinks",
+      "time": "2h",
+      "text": "The city is planning new bike lanes downtown, which removes about 200 parking spots. I'm sceptical because I depend on my car for work. What do you think?",
+      "stats": [
+        "24",
+        "3",
+        "57"
+      ],
+      "replies": [
+        {
+          "author": "Sabine",
+          "handle": "@sabine_m",
+          "text": "I get that. The plan also adds new delivery zones though, maybe that helps you?"
+        },
+        {
+          "author": "Tom",
+          "handle": "@tom.b",
+          "text": "I cycle every day and I'm looking forward to it. You're right that parking will be missed, though."
+        },
+        {
+          "author": "Kevin",
+          "handle": "@kevin_thinks",
+          "text": "I missed the delivery zones, thanks! 👍"
+        }
+      ]
+    },
+    "goodText": [
+      "Same topic, same Kevin. But this time with facts, an honest opinion of his own and a real question.",
+      "The replies are calmer because nobody is attacked. Maybe nobody changes their mind, but *everyone knows more afterwards.*"
+    ],
+    "goodListTitle": "What makes a good post:",
+    "dos": [
+      "Criticize the issue, not the person.",
+      "Drop the hyperboles ('Unbelievable!', 'Scandal!').",
+      "Link real sources instead of doctoring screenshots.",
+      "Accept that other opinions exist without losing your cool."
+    ],
+    "goodOutro": "*If you want to convince people, you don't need bait.* 🤝",
     "quickTitle": "Quick pre-post check",
     "quick": [
       "Do you have facts or just a high heart rate?",
@@ -119,51 +244,31 @@
         "*Touch Grass:* The world outside your feed is usually much more peaceful."
       ]
     },
+    "share": "Like this reminder? Share the link or use the hashtag #StopRagebait.",
+    "footerNote": "This is only half serious, so please don't get mad at the person who sent you here. 😉",
     "footerLeft": "This project is free to use. (CC BY 3.0)",
-    "footerRight": "Made with ♥️ and a dash of sarcasm.",
-    "share": "Like this reminder? Share the link or use the hashtag #StopRagebait."
+    "footerRight": "Made with ♥️ and a dash of sarcasm."
   },
   "nl": {
     "name": "Nederlands",
-    "title": "Stop Ragebait",
     "ogLocale": "nl_NL",
-    "ogImageAlt": "Explosie-emoji naast de tekst",
+    "title": "Stop Ragebait",
     "tagline": "Deze post is een val. Stop de ragebait.",
     "sub": "Je hebt deze link ontvangen omdat jouw post (of je reactie erop) kunstmatige woede aanwakkert in plaats van echte waarde te bieden.",
     "cta": "Link kopiëren",
     "copied": "Gekopieerd!",
-    "langLabel": "Taal",
-    "themeToDark": "Donker kleurenschema inschakelen",
-    "themeToLight": "Licht kleurenschema inschakelen",
-    "whyTitle": "Waarom dit belangrijk is",
-    "why": [
-      "Ragebait manipuleert emoties om kliks en reacties af te dwingen.",
-      "Het vergiftigt de online discussie voor goedkope aandacht.",
-      "Het maakt ons allemaal dommer omdat we tegen schaduwen vechten in plaats van feiten."
-    ],
-    "dosTitle": "Aan de maker: Doe het beter",
     "dos": [
       "Bekritiseer het onderwerp, niet de persoon.",
       "Laat de hyperbolen weg ('Ongelooflijk!', 'Schandaal!').",
       "Link naar echte bronnen in plaats van screenshots te vervormen.",
       "Accepteer dat andere meningen bestaan zonder uit je dak te gaan."
     ],
-    "dontsTitle": "Aan de community: Trap er niet in",
     "donts": [
       "Schrijf geen boze reactie – dat levert de maker geld op.",
       "Deel de post niet om te laten zien hoe 'dom' hij is.",
       "Ga niet mee in gaslighting of ad-hominem aanvallen.",
       "Verspil geen tijd aan iemand die alleen wil provoceren."
     ],
-    "examplesTitle": "De intentie herkennen",
-    "bad": "Ragebait-tactiek",
-    "good": "Eerlijke discussie",
-    "ex1bad": "Opzettelijke fouten maken zodat mensen ze willen corrigeren.",
-    "ex1good": "Zorgvuldig werken en correcties dankbaar aannemen.",
-    "ex2bad": "Complexe onderwerpen reduceren tot 'wij tegen zij'.",
-    "ex2good": "Ruimte laten voor nuance en verschillende perspectieven tonen.",
-    "ex3bad": "Boze emoji’s en caps lock gebruiken als vervanging voor argumenten.",
-    "ex3good": "Blijf rustig. Wie het hardst schreeuwt, heeft meestal het zwakste punt.",
     "quickTitle": "Snelle check (voor je post)",
     "quick": [
       "Heb je feiten of alleen emotie?",
@@ -187,45 +292,24 @@
   },
   "fr": {
     "name": "Français",
-    "title": "Stop Ragebait",
     "ogLocale": "fr_FR",
-    "ogImageAlt": "Emoji explosion à côté du texte",
+    "title": "Stop Ragebait",
     "tagline": "Ce post est un piège. Arrêtez le ragebait.",
     "sub": "Vous avez reçu ce lien parce que votre post (ou votre réaction) attise une colère artificielle au lieu d'apporter de la valeur.",
     "cta": "Copier le lien",
     "copied": "Copié !",
-    "langLabel": "Langue",
-    "themeToDark": "Activer le thème sombre",
-    "themeToLight": "Activer le thème clair",
-    "whyTitle": "Pourquoi c'est important",
-    "why": [
-      "Le ragebait manipule les émotions pour forcer les clics et les commentaires.",
-      "Il empoisonne la culture en ligne pour une visibilité bon marché.",
-      "Il nous rend tous ridicules en combattant des fantômes plutôt que des faits."
-    ],
-    "dosTitle": "Au Créateur : Faites mieux",
     "dos": [
       "Critiquez le sujet, pas la personne.",
       "Abandonnez les hyperboles ('Incroyable !', 'Scandale !').",
       "Citez de vraies sources au lieu de falsifier des captures d'écran.",
       "Acceptez que d'autres opinions existent sans perdre votre calme."
     ],
-    "dontsTitle": "À la Communauté : N'y tombez pas",
     "donts": [
       "N'écrivez pas de commentaire en colère – ça rémunère le créateur.",
       "Ne partagez pas le post juste pour montrer à quel point c'est 'nul'.",
       "Ne vous engagez pas dans du gaslighting ou des attaques ad hominem.",
       "Ne gaspillez pas votre temps sur quelqu'un qui veut juste provoquer."
     ],
-    "examplesTitle": "Repérer l'intention",
-    "bad": "Tactique Ragebait",
-    "good": "Discours Honnête",
-    "ex1bad": "Faire des erreurs délibérées pour que les gens se sentent obligés de les corriger.",
-    "ex1good": "Être rigoureux et accepter les corrections avec grâce.",
-    "ex2bad": "Réduire des sujets complexes à 'Nous contre Eux'.",
-    "ex2good": "Accepter la nuance et examiner différentes perspectives.",
-    "ex3bad": "Utiliser des emojis de rage et des majuscules en guise d'arguments.",
-    "ex3good": "Restez calme. Celui qui crie le plus fort a généralement le point le plus faible.",
     "quickTitle": "Vérification rapide avant de publier",
     "quick": [
       "Avez-vous des faits ou juste le cœur qui s'emballe ?",
