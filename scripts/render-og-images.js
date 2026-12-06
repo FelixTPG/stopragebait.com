@@ -5,7 +5,7 @@
 const fs = require("fs");
 const os = require("os");
 const path = require("path");
-const { execFileSync } = require("child_process");
+const {execFileSync} = require("child_process");
 const translations = require("../src/translation.json");
 
 const chrome = process.env.CHROME || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
@@ -34,22 +34,22 @@ const page = (lang, tagline) => `<!DOCTYPE html>
   <h1>${tagline.split(/(?<=[.!?])\s+/).map((s) => `<span>${escape(s)}</span>`).join(" ")}</h1>
 </body></html>`;
 
-fs.mkdirSync(outDir, { recursive: true });
+fs.mkdirSync(outDir, {recursive: true});
 
 for (const [lang, t] of Object.entries(translations)) {
-  const htmlFile = path.join(tmpDir, `og-${lang}.html`);
-  const pngFile = path.join(outDir, `og-${lang}.png`);
-  fs.writeFileSync(htmlFile, page(lang, t.tagline));
-  execFileSync(chrome, [
-    "--headless=new",
-    "--disable-gpu",
-    "--hide-scrollbars",
-    "--force-device-scale-factor=1",
-    "--window-size=1200,630",
-    `--screenshot=${pngFile}`,
-    `file://${htmlFile}`,
-  ], { stdio: "ignore" });
-  console.log(`wrote ${path.relative(process.cwd(), pngFile)}`);
+    const htmlFile = path.join(tmpDir, `og-${lang}.html`);
+    const pngFile = path.join(outDir, `og-${lang}.png`);
+    fs.writeFileSync(htmlFile, page(lang, t.tagline));
+    execFileSync(chrome, [
+        "--headless=new",
+        "--disable-gpu",
+        "--hide-scrollbars",
+        "--force-device-scale-factor=1",
+        "--window-size=1200,630",
+        `--screenshot=${pngFile}`,
+        `file://${htmlFile}`,
+    ], {stdio: "ignore"});
+    console.log(`wrote ${path.relative(process.cwd(), pngFile)}`);
 }
 
-fs.rmSync(tmpDir, { recursive: true, force: true });
+fs.rmSync(tmpDir, {recursive: true, force: true});
