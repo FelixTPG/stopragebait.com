@@ -1,8 +1,6 @@
 #!/usr/bin/env node
-// Runs after `npm run build` (npm "postbuild" hook).
-// Link-preview crawlers (Discord, WhatsApp, Slack, ...) do not run JavaScript, so every language
-// needs its own static HTML with translated meta tags: build/<lang>/index.html. The React app
-// reads the language from that path. The root build/index.html keeps the English defaults.
+// postbuild: link preview crawlers (discord, whatsapp, ...) don't run js,
+// so every language gets its own static build/<lang>/index.html with translated meta tags
 
 const fs = require("fs");
 const path = require("path");
@@ -30,7 +28,8 @@ const alternates =
         .join("") + `<link rel="alternate" hreflang="x-default" href="${SITE}/"/>`;
 
 function localize(lang, urlPath) {
-  const t = translations[lang];
+  // missing keys fall back to English, like in the app
+  const t = { ...translations.en, ...translations[lang] };
   let html = base;
   html = replaceOnce(html, /<html lang="[^"]*">/, `<html lang="${lang}">`, "<html lang>");
   html = replaceOnce(html, /<title>[^<]*<\/title>/, `<title>${attr(`${t.title}: ${t.tagline}`)}</title>`, "<title>");

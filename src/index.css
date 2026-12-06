@@ -2,10 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/*
-  Palette inspired by nohello.net: near-white paper, navy ink,
-  one red accent (the "stop"). Dark mode keeps the navy family.
-*/
+/* palette inspired by nohello.net, dark mode keeps the navy tones */
 :root {
   --bg: #f8f9fb;
   --surface: #ffffff;
@@ -22,6 +19,7 @@
   --good-bg: #eff8f3;
   --good-line: #c9e6d6;
   --good-ink: #1d6b45;
+  --footer: #eceff4;
   color-scheme: light;
 }
 
@@ -41,6 +39,7 @@
   --good-bg: #0f2420;
   --good-line: #1d4537;
   --good-ink: #7fd3a7;
+  --footer: #111a2e;
   color-scheme: dark;
 }
 

@@ -7,12 +7,12 @@
     <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png"/>
     <link rel="manifest" href="%PUBLIC_URL%/manifest.json"/>
 
-    <!-- Set the colour scheme before first paint so dark-mode visitors see no light flash. -->
+    <!-- set dark mode before first paint (no flash) -->
     <script>if (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches) document.documentElement.classList.add("dark");</script>
     <meta name="theme-color" content="#f8f9fb" media="(prefers-color-scheme: light)"/>
     <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)"/>
 
-    <!-- English defaults for the root URL; scripts/localize-html.js writes /de/, /en/, /nl/, /fr/ from these. -->
+    <!-- english defaults, scripts/localize-html.js writes the /<lang>/ pages from these -->
     <title>Stop Ragebait: This post is a trap. Stop the ragebait.</title>
     <meta name="description" content="You received this link because your post (or your reaction to it) is fueling artificial rage instead of adding anything to the topic."/>
     <meta property="og:type" content="website"/>

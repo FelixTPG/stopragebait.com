@@ -1,8 +1,6 @@
 #!/usr/bin/env node
-// Renders public/og/og-<lang>.png (1200×630) for link previews in Discord, WhatsApp, Slack etc.
-// Run manually after changing a tagline: `npm run og-images`. Needs a local Chrome/Chromium;
-// set CHROME=/path/to/chrome if it is not in the default macOS location.
-// The PNGs are committed, so CI never needs a browser.
+// renders public/og/og-<lang>.png, run `npm run og-images` after changing a tagline
+// needs a local chrome (CHROME=/path/to/chrome to override); the pngs are committed, so ci needs no browser
 
 const fs = require("fs");
 const os = require("os");
@@ -16,7 +14,7 @@ const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "og-"));
 
 const escape = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
-// Same palette as src/index.css (light scheme), logo emoji as on the site.
+// light palette from src/index.css
 const page = (lang, tagline) => `<!DOCTYPE html>
 <html lang="${lang}"><head><meta charset="utf-8"><style>
   html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
