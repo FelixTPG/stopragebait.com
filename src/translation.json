@@ -120,6 +120,7 @@
       ]
     },
     "share": "Magst du diese Erinnerung? Teile den Link oder nutze den Hashtag #StopRagebait.",
+    "shareHashtag": "#Wutköder",
     "footerNote": "Das Ganze ist nur halb ernst gemeint. Sei also bitte nicht sauer auf die Person, die dir diesen Link geschickt hat. 😉",
     "footerLeft": "Dieses Projekt ist frei nutzbar. (CC BY 3.0)",
     "footerRight": "Gemacht mit ♥️ und einem Hauch Sarkasmus."
@@ -245,30 +246,116 @@
       ]
     },
     "share": "Like this reminder? Share the link or use the hashtag #StopRagebait.",
+    "shareHashtag": "#Wutköder",
     "footerNote": "This is only half serious, so please don't get mad at the person who sent you here. 😉",
     "footerLeft": "This project is free to use. (CC BY 3.0)",
-    "footerRight": "Made with ♥️ and a dash of sarcasm."
+    "footerRight": "Made with ♥️ and a dash of sarcasm.",
+    "footerCredits": "You want to translate into your language? Open a {GitHub} pull request! Design inspired by {nohello.net}.",
+    "noscript": "You need to enable JavaScript to run this app."
   },
   "nl": {
     "name": "Nederlands",
-    "ogLocale": "nl_NL",
     "title": "Stop Ragebait",
+    "ogLocale": "nl_NL",
+    "ogImageAlt": "Explosie-emoji naast de tekst",
     "tagline": "Deze post is een val. Stop de ragebait.",
+    "lead": "Stel je voor dat iemand midden in een drukke winkelstraat expres onzin staat te schreeuwen, puur zodat er zo veel mogelijk mensen omheen komen staan en terugschreeuwen. 📢",
     "sub": "Je hebt deze link ontvangen omdat jouw post (of je reactie erop) kunstmatige woede aanwakkert in plaats van echte waarde te bieden.",
     "cta": "Link kopiëren",
     "copied": "Gekopieerd!",
-    "dos": [
-      "Bekritiseer het onderwerp, niet de persoon.",
-      "Laat de hyperbolen weg ('Ongelooflijk!', 'Schandaal!').",
-      "Link naar echte bronnen in plaats van screenshots te vervormen.",
-      "Accepteer dat andere meningen bestaan zonder uit je dak te gaan."
+    "langLabel": "Taal",
+    "themeToDark": "Overschakelen naar donkere modus",
+    "themeToLight": "Overschakelen naar lichte modus",
+    "statsLabels": [
+      "Reacties",
+      "Reposts",
+      "Likes"
     ],
+    "badTitle": "❌ Zo dus niet",
+    "badPostLabel": "Voorbeeld: een ragebaitpost met reacties",
+    "badPost": {
+      "author": "Kevin",
+      "handle": "@kevin_denkt",
+      "time": "2 uur geleden",
+      "text": "ONGELOOFLIJK!!! 😡 De stad legt FIETSPADEN aan en schrapt daarvoor parkeerplaatsen. Wie dat een goed idee vindt, heeft geen idee hoe het er in het echte leven aan toegaat. Delen voordat dit wordt verwijderd!!!",
+      "stats": [
+        "1.284",
+        "3.402",
+        "812"
+      ],
+      "replies": [
+        {
+          "author": "Sabine",
+          "handle": "@sabine_m",
+          "text": "Wat een onzin, verdiep je er eens in!!! 🤬"
+        },
+        {
+          "author": "Tom",
+          "handle": "@tom.b",
+          "text": "Door mensen zoals jij gaat alles naar de knoppen."
+        },
+        {
+          "author": "Lea",
+          "handle": "@lea",
+          "text": "stopragebait.com/nl",
+          "link": true
+        }
+      ]
+    },
+    "badText": [
+      "Het gaat Kevin niet om de fietspaden. Hij wil reacties uitlokken met hoofdletters, verontwaardiging, een zondebok en verzonnen tijdsdruk. Elke boze reactie duwt zijn post weer wat hoger in de feed.",
+      "Sabine en Tom doen precies waar de post op aanstuurt. Kevin bereikt meer mensen en niemand weet iets meer over de fietspaden. Lea pakt het beter aan: *link erbij en doorscrollen.*"
+    ],
+    "badListTitle": "Als je zo’n post tegenkomt:",
     "donts": [
       "Schrijf geen boze reactie – dat levert de maker geld op.",
       "Deel de post niet om te laten zien hoe 'dom' hij is.",
       "Ga niet mee in gaslighting of ad-hominem aanvallen.",
       "Verspil geen tijd aan iemand die alleen wil provoceren."
     ],
+    "badOutro": "*Reageer niet uit boosheid. Deel de post niet. Scrol verder.* 😮‍💨",
+    "goodTitle": "✅ Zo kan het ook",
+    "goodPostLabel": "Voorbeeld: een genuanceerde post met reacties",
+    "goodPost": {
+      "author": "Kevin",
+      "handle": "@kevin_denkt",
+      "time": "2 uur geleden",
+      "text": "De stad wil nieuwe fietspaden aanleggen in het centrum. Daardoor verdwijnen zo’n 200 parkeerplaatsen. Ik heb mijn twijfels, want voor mijn werk heb ik de auto nodig. Hoe kijken jullie ernaar?",
+      "stats": [
+        "24",
+        "3",
+        "57"
+      ],
+      "replies": [
+        {
+          "author": "Sabine",
+          "handle": "@sabine_m",
+          "text": "Dat snap ik. Volgens het plan komen er ook nieuwe laad- en loszones. Zou dat je helpen?"
+        },
+        {
+          "author": "Tom",
+          "handle": "@tom.b",
+          "text": "Ik fiets elke dag en kijk ernaar uit. Je hebt wel gelijk dat er minder plek zal zijn om te parkeren."
+        },
+        {
+          "author": "Kevin",
+          "handle": "@kevin_denkt",
+          "text": "Die laad- en loszones had ik over het hoofd gezien. Bedankt! 👍"
+        }
+      ]
+    },
+    "goodText": [
+      "Hetzelfde onderwerp, dezelfde Kevin. Deze keer komt hij met feiten, zegt hij eerlijk wat hij ervan vindt en stelt hij een oprechte vraag.",
+      "De reacties zijn rustiger, omdat niemand zich aangevallen voelt. Misschien verandert niemand van mening, maar *iedereen heeft iets bijgeleerd.*"
+    ],
+    "goodListTitle": "Wat maakt een post goed?",
+    "dos": [
+      "Bekritiseer het onderwerp, niet de persoon.",
+      "Laat de hyperbolen weg ('Ongelooflijk!', 'Schandaal!').",
+      "Link naar echte bronnen in plaats van screenshots te vervormen.",
+      "Accepteer dat andere meningen bestaan zonder uit je dak te gaan."
+    ],
+    "goodOutro": "*Wie wil overtuigen, heeft geen lokaas nodig.* 🤝",
     "quickTitle": "Snelle check (voor je post)",
     "quick": [
       "Heb je feiten of alleen emotie?",
@@ -286,30 +373,117 @@
         "*Raak gras aan:* De wereld buiten je feed is meestal een stuk rustiger."
       ]
     },
+    "share": "Vind je dit een goede reminder? Deel de link of gebruik de hashtag #StopRagebait.",
+    "shareHashtag": "#Woedeaas",
+    "footerNote": "Dit is maar half serieus bedoeld, dus word alsjeblieft niet boos op degene die je deze link heeft gestuurd. 😉",
     "footerLeft": "Dit project is vrij te gebruiken. (CC BY 3.0)",
     "footerRight": "Gemaakt met ♥️ en een vleugje sarcasme.",
-    "share": "Vind je dit een goede reminder? Deel de link of gebruik de hashtag #StopRagebait."
+    "footerCredits": "Wil je de site naar je eigen taal vertalen? Open een pull request op {GitHub}! Het ontwerp is geïnspireerd op {nohello.net}.",
+    "noscript": "Schakel JavaScript in om deze app te gebruiken."
   },
   "fr": {
     "name": "Français",
-    "ogLocale": "fr_FR",
     "title": "Stop Ragebait",
+    "ogLocale": "fr_FR",
+    "ogImageAlt": "Émoji d’explosion à côté du texte",
     "tagline": "Ce post est un piège. Arrêtez le ragebait.",
+    "lead": "Imaginez quelqu’un qui se met à crier n’importe quoi au milieu d’une rue bondée, juste pour qu’un maximum de gens s’attroupent et lui crient dessus à leur tour. 📢",
     "sub": "Vous avez reçu ce lien parce que votre post (ou votre réaction) attise une colère artificielle au lieu d'apporter de la valeur.",
     "cta": "Copier le lien",
     "copied": "Copié !",
-    "dos": [
-      "Critiquez le sujet, pas la personne.",
-      "Abandonnez les hyperboles ('Incroyable !', 'Scandale !').",
-      "Citez de vraies sources au lieu de falsifier des captures d'écran.",
-      "Acceptez que d'autres opinions existent sans perdre votre calme."
+    "langLabel": "Langue",
+    "themeToDark": "Passer au mode sombre",
+    "themeToLight": "Passer au mode clair",
+    "statsLabels": [
+      "Réponses",
+      "Republications",
+      "Mentions J’aime"
     ],
+    "badTitle": "❌ À éviter",
+    "badPostLabel": "Exemple de post de ragebait avec des réponses",
+    "badPost": {
+      "author": "Kevin",
+      "handle": "@kevin_pense",
+      "time": "il y a 2 h",
+      "text": "C’EST HALLUCINANT !!! 😡 La ville aménage des PISTES CYCLABLES et supprime des places de stationnement. Ceux qui trouvent ça bien sont complètement déconnectés de la réalité. Partagez avant que le post soit supprimé !!!",
+      "stats": [
+        "1 284",
+        "3 402",
+        "812"
+      ],
+      "replies": [
+        {
+          "author": "Sabine",
+          "handle": "@sabine_m",
+          "text": "N’importe quoi, renseigne-toi un peu !!! 🤬"
+        },
+        {
+          "author": "Tom",
+          "handle": "@tom.b",
+          "text": "C’est à cause de gens comme toi que tout part en vrille."
+        },
+        {
+          "author": "Lea",
+          "handle": "@lea",
+          "text": "stopragebait.com/fr",
+          "link": true
+        }
+      ]
+    },
+    "badText": [
+      "Kevin se fiche des pistes cyclables. Ce qu’il veut, ce sont des réactions. Pour les obtenir, il mise sur les majuscules, l’indignation, un bouc émissaire et un faux sentiment d’urgence. Chaque réponse furieuse fait remonter son post dans le fil.",
+      "Sabine et Tom tombent pile dans le piège. Kevin gagne en visibilité et personne n’en sait plus sur les pistes cyclables. Lea a eu le bon réflexe : *laisser le lien et passer à la suite.*"
+    ],
+    "badListTitle": "Si vous tombez sur ce genre de post :",
     "donts": [
       "N'écrivez pas de commentaire en colère – ça rémunère le créateur.",
       "Ne partagez pas le post juste pour montrer à quel point c'est 'nul'.",
       "Ne vous engagez pas dans du gaslighting ou des attaques ad hominem.",
       "Ne gaspillez pas votre temps sur quelqu'un qui veut juste provoquer."
     ],
+    "badOutro": "*Ne répondez pas sous le coup de la colère. Ne partagez pas. Passez à la suite.* 😮‍💨",
+    "goodTitle": "✅ Essayez plutôt ceci",
+    "goodPostLabel": "Exemple de post nuancé avec des réponses",
+    "goodPost": {
+      "author": "Kevin",
+      "handle": "@kevin_pense",
+      "time": "il y a 2 h",
+      "text": "La ville prévoit de nouvelles pistes cyclables en centre-ville. Environ 200 places de stationnement vont disparaître. J’ai des réserves, parce que j’ai besoin de ma voiture pour travailler. Qu’en pensez-vous ?",
+      "stats": [
+        "24",
+        "3",
+        "57"
+      ],
+      "replies": [
+        {
+          "author": "Sabine",
+          "handle": "@sabine_m",
+          "text": "Je comprends. Le projet prévoit aussi de nouvelles zones de livraison. Ça pourrait t’aider ?"
+        },
+        {
+          "author": "Tom",
+          "handle": "@tom.b",
+          "text": "Je fais du vélo tous les jours et j’ai hâte. Cela dit, c’est vrai qu’il y aura moins de places pour se garer."
+        },
+        {
+          "author": "Kevin",
+          "handle": "@kevin_pense",
+          "text": "Je n’avais pas vu les zones de livraison. Merci ! 👍"
+        }
+      ]
+    },
+    "goodText": [
+      "Même sujet, même Kevin. Cette fois, il présente des faits, donne franchement son avis et pose une vraie question.",
+      "Les réponses sont plus calmes, parce que personne ne se fait attaquer. Peut-être que personne ne changera d’avis, mais *tout le monde aura appris quelque chose.*"
+    ],
+    "goodListTitle": "Qu’est-ce qui fait un bon post ?",
+    "dos": [
+      "Critiquez le sujet, pas la personne.",
+      "Abandonnez les hyperboles ('Incroyable !', 'Scandale !').",
+      "Citez de vraies sources au lieu de falsifier des captures d'écran.",
+      "Acceptez que d'autres opinions existent sans perdre votre calme."
+    ],
+    "goodOutro": "*Pour convaincre, pas besoin de tendre un piège.* 🤝",
     "quickTitle": "Vérification rapide avant de publier",
     "quick": [
       "Avez-vous des faits ou juste le cœur qui s'emballe ?",
@@ -327,8 +501,12 @@
         "*Déconnectez :* Le monde en dehors de votre fil d'actualité est généralement bien plus paisible."
       ]
     },
+    "share": "Vous aimez ce rappel ? Partagez le lien ou utilisez le hashtag #StopRagebait.",
+    "shareHashtag": "#PiègeÀColère",
+    "footerNote": "Tout ceci est à moitié sérieux, alors ne vous fâchez pas contre la personne qui vous a envoyé ce lien. 😉",
     "footerLeft": "Ce projet est libre d'utilisation. (CC BY 3.0)",
     "footerRight": "Fait avec ♥️ et une pincée de sarcasme.",
-    "share": "Vous aimez ce rappel ? Partagez le lien ou utilisez le hashtag #StopRagebait."
+    "footerCredits": "Vous voulez traduire le site dans votre langue ? Ouvrez une pull request sur {GitHub} ! Le design s’inspire de {nohello.net}.",
+    "noscript": "Activez JavaScript pour utiliser cette application."
   }
 }

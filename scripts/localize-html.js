@@ -33,6 +33,7 @@ function localize(lang, urlPath) {
     let html = base;
     html = replaceOnce(html, /<html lang="[^"]*">/, `<html lang="${lang}">`, "<html lang>");
     html = replaceOnce(html, /<title>[^<]*<\/title>/, `<title>${attr(`${t.title}: ${t.tagline}`)}</title>`, "<title>");
+    html = replaceOnce(html, /<noscript>[^<]*<\/noscript>/, `<noscript>${attr(t.noscript)}</noscript>`, "<noscript>");
     html = setMeta(html, "name", "description", t.sub);
     html = setMeta(html, "property", "og:url", `${SITE}${urlPath}`);
     html = setMeta(html, "property", "og:locale", t.ogLocale);

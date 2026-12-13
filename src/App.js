@@ -2,6 +2,10 @@ import React, {useMemo, useState, useEffect, useCallback} from "react";
 import translations from "./translation.json";
 
 const supported = Object.keys(translations);
+const footerLinks = {
+    "{GitHub}": "https://github.com/FelixTPG/stopragebait.com",
+    "{nohello.net}": "https://nohello.net",
+};
 
 // url (shared links) > saved choice > browser language
 function initialLang() {
@@ -41,6 +45,7 @@ export default function StopRagebait() {
     // when language changes, update document lang, url and localStorage
     useEffect(() => {
         document.documentElement.lang = lang;
+        document.title = `${t.title}: ${t.tagline}`;
 
         // copied links keep the language, so the link preview matches
         const path = `/${lang}/`;
@@ -53,7 +58,7 @@ export default function StopRagebait() {
         } catch {
             // ignore
         }
-    }, [lang]);
+    }, [lang, t]);
 
     // link copy - try async clipboard first, fallback to textarea
     const copy = useCallback(async () => {
@@ -222,7 +227,7 @@ export default function StopRagebait() {
                         <div className="flex flex-wrap items-center gap-3">
                             <Badge text="stopragebait.com"/>
                             <Badge text="#StopRagebait"/>
-                            <Badge text="#Wutköder"/>
+                            <Badge text={t.shareHashtag}/>
                             <Badge text="0/10 Ragebait"/>
                         </div>
                     </div>
@@ -235,13 +240,13 @@ export default function StopRagebait() {
                         <span>{t.footerLeft}</span>
                         <span>{t.footerRight}</span>
                     </div>
-                    <p lang="en" className="text-sm">
-                        You want to translate into your language? Open a <a
-                        href="https://github.com/FelixTPG/stopragebait.com" target="_blank" rel="noopener noreferrer"
-                        className="text-accent underline underline-offset-2 hover:no-underline font-medium">GitHub</a> pull
-                        request!
-                        {" "}Design inspired by <a href="https://nohello.net" target="_blank" rel="noopener noreferrer"
-                                                   className="text-accent underline underline-offset-2 hover:no-underline font-medium">nohello.net</a>.
+                    <p lang={fallbackLang("footerCredits")} className="text-sm">
+                        {t.footerCredits.split(/(\{GitHub\}|\{nohello\.net\})/g).map((part, i) => footerLinks[part] ? (
+                            <a key={i} href={footerLinks[part]} target="_blank" rel="noopener noreferrer"
+                               className="text-accent underline underline-offset-2 hover:no-underline font-medium">
+                                {part.slice(1, -1)}
+                            </a>
+                        ) : part)}
                     </p>
                 </div>
             </footer>
